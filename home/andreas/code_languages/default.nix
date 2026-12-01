@@ -13,7 +13,8 @@
       west
     ]))
     gcc
+    ncurses
+    ncurses.dev
     mathematica
   ];
 }
-

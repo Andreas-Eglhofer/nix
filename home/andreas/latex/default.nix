@@ -1,51 +1,7 @@
 { config, pkgs, ... }:
 
 let
-tex = pkgs.texliveBasic.withPackages (ps: with ps; [
-  # Build tools
-  latexmk
-
-  # Mathematics and physics
-  amscls
-  amsmath
-  amsfonts
-  mathtools
-  tools
-  siunitx
-  physics
-  esint
-
-  # Graphics
-  pgf
-  tikz-3dplot
-  pgfplots
-  xcolor
-
-  # Fonts
-  ec
-  cm-super
-  lm
-  cfr-lm
-  nfssext-cfr
-  marvosym
-  fontawesome5
-
-  # Layout and formatting
-  geometry
-  enumitem
-  fancyhdr
-  needspace
-  hyperref
-  float
-  ragged2e
-  preprint
-  wrapfig
-  lipsum
-  titlesec
-  tcolorbox
-  environ
-  etoolbox
-]);
+tex = pkgs.texliveFull;
 in
 {
 home.packages = [

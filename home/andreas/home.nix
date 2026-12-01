@@ -19,7 +19,8 @@
     ./code_languages
     ./tio
     ./keepassxc
-    ./qemu
+    ./larp
+    ./renode
   ];
 
   home.username = "andreas";

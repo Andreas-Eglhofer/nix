@@ -27,9 +27,11 @@ isNormalUser = true;
 extraGroups = [
 "wheel"
 "networkmanager"
+"docker"
 ];
 };
 
+virtualisation.docker.enable = true;
 security.sudo.wheelNeedsPassword = true;
 security.rtkit.enable = true;
 

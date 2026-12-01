@@ -10,7 +10,8 @@
     ];
 
     shellAliases = {
-      ls = "ls -lah";
+      "batt" = "upower -i /org/freedesktop/UPower/devices/battery_BAT0";
+      "ls" = "ls -lah";
       ".." = "cd ..";
       "..." = "cd ../..";
     };

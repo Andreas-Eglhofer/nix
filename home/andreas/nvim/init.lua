@@ -18,5 +18,9 @@ vim.opt.scrolloff = 4
 vim.opt.wrap = false
 vim.opt.mouse = "a"
 vim.opt.confirm = true
+vim.opt.swapfile = false
+
+vim.opt.termguicolors = true
+vim.cmd.colorscheme("vim")
 
 vim.g.vimtex_view_method = "zathura"
